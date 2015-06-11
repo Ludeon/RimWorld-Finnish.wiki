@@ -12,7 +12,7 @@ Detailed view of changed lines can be found in the relevant commits: [Update key
 - [ ] [Keyed/Letters.xml](../blob/master/Keyed/Letters.xml)
 - [ ] [Keyed/Messages.xml](../blob/master/Keyed/Messages.xml)
 - [ ] [Keyed/Misc_Gameplay.xml](../blob/master/Keyed/Misc_Gameplay.xml)
-- [ ] [DefInjected/BrokenStateDef/BrokenStates.xml](../blob/master/DefInjected/BrokenStateDef/BrokenStates.xml)
+- [x] [DefInjected/BrokenStateDef/BrokenStates.xml](../blob/master/DefInjected/BrokenStateDef/BrokenStates.xml)
 - [ ] [DefInjected/ConceptDef/Concepts_Noted.xml](../blob/master/DefInjected/ConceptDef/Concepts_Noted.xml)
 - [ ] [DefInjected/HediffDef/Hediffs_GlobalMisc.xml](../blob/master/DefInjected/HediffDef/Hediffs_GlobalMisc.xml)
 - [ ] [DefInjected/JobDef/Jobs_Joy.xml](../blob/master/DefInjected/JobDef/Jobs_Joy.xml)
