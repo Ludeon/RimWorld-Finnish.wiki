@@ -5,7 +5,7 @@
 
 ## List of files to translate
 Detailed view of changed lines can be found in the relevant commits: [Update keyeds to alpha 11](../commit/af4e6d1a01df57d5705789439091bcea1d737cac) and [Update DefInjecteds to alpha 11](../commit/90dd1ed03c0bbfe6fbed05d2d5d45fb2818493ae)
-- [ ] [Keyed/Designators.xml](../blob/master/Keyed/Designators.xml)
+- [x] [Keyed/Designators.xml](../blob/master/Keyed/Designators.xml)
 - [ ] [Dialogs_Various.xml](../blob/master/Keyed/Dialogs_Various.xml)
 - [ ] [Keyed/GameplayCommands.xml](../blob/master/Keyed/GameplayCommands.xml)
 - [ ] [Keyed/Incidents.xml](../blob/master/Keyed/Incidents.xml)
