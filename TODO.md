@@ -27,4 +27,5 @@ Detailed view of changed lines can be found in the relevant commits: [Update key
 - [ ] [DefInjected/ThoughtDef/Thoughts_RandomMood.xml](../../blob/master/DefInjected/ThoughtDef/Thoughts_RandomMood.xml)
 - [ ] [DefInjected/TimeAssignmentDef/TimeAssignments.xml](../../blob/master/DefInjected/TimeAssignmentDef/TimeAssignments.xml)
 - [ ] [DefInjected/WorkGiverDef/WorkGivers.xml](../../blob/master/DefInjected/WorkGiverDef/WorkGivers.xml)
+- [ ] [All NameBanks](../../blob/master/Strings/NameBanks)
 
