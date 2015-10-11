@@ -4,7 +4,7 @@
 * Spelling/grammar checking
 
 ## Untranslated tags
-Untranslated tags in "C:\Users\Ukuku\Documents\GitHub\RimWorld-Finnish":
+
     DefInjected\BiomeDef\Biomes.xml
         Tundra.label
     DefInjected\DamageDef\Damages_Misc.xml
