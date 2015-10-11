@@ -4,165 +4,30 @@
 * Spelling/grammar checking
 
 ## Untranslated tags
-    DefInjected\PawnKindDef\PawnKinds_Animal_Arid.xml
-        Muffalo.lifeStages.0.label
-        Dromedary.lifeStages.0.label
-        Elephant.label
-        Elephant.label
-        Elephant.lifeStages.0.label
-    DefInjected\PawnKindDef\PawnKinds_Animal_Farm.xml
-        Chicken.label
-        Chicken.label
-        Chicken.labelMale
-        Chicken.labelFemale
-        Chicken.lifeStages.0.label
-        Pig.label
-        Pig.label
-        Pig.labelFemale
-        Pig.lifeStages.0.label
-        Cow.label
-        Cow.label
-        Cow.labelMale
-        Cow.labelFemale
-        Cow.lifeStages.0.label
-        Alpaca.label
-        Alpaca.label
+Untranslated tags in "C:\Users\Ukuku\Documents\GitHub\RimWorld-Finnish":
+    DefInjected\BiomeDef\Biomes.xml
+        Tundra.label
+    DefInjected\DamageDef\Damages_Misc.xml
+        EMP.label
+    DefInjected\HairDef\HairsGeneral.xml
+        Topdog.label
+        Senorita.label
+        Scatman.label
+    DefInjected\HediffDef\Hediffs_Infections.xml
+        Malaria.label
+    DefInjected\HediffDef\Hediffs_OldAge.xml
+        Dementia.label
     DefInjected\PawnKindDef\PawnKinds_Animal_Pet.xml
         Warg.label
         Warg.label
-        Warg.lifeStages.0.label
-        YorkshireTerrier.label
-        YorkshireTerrier.label
-        YorkshireTerrier.lifeStages.0.label
         Husky.label
         Husky.label
-        Husky.lifeStages.0.label
-        LabradorRetriever.label
-        LabradorRetriever.label
-        LabradorRetriever.lifeStages.0.label
     DefInjected\PawnKindDef\PawnKinds_Animal_Temperate.xml
-        WildBoar.label
-        WildBoar.label
-        Deer.labelMale
-        Deer.labelFemale
-        Elk.lifeStages.0.label
         Thrumbo.label
         Thrumbo.label
-        Thrumbo.lifeStages.0.label
     DefInjected\PawnKindDef\PawnKinds_Animal_Tropical.xml
         Chinchilla.label
         Chinchilla.label
-        Boomalope.label
-        Boomalope.label
-        Boomalope.lifeStages.0.label
-        Capybara.label
-        Capybara.label
-    DefInjected\RaidStrategyDef\RaidStrategies.xml
-        StageThenAttack.letterLabelEnemy
-        StageThenAttack.arrivalTextEnemy
-        StageThenAttack.letterLabelFriendly
-        StageThenAttack.arrivalTextFriendly
-        ImmediateAttack.letterLabelEnemy
-        ImmediateAttack.arrivalTextEnemy
-        ImmediateAttack.letterLabelFriendly
-        ImmediateAttack.arrivalTextFriendly
-        ImmediateAttackSappers.letterLabelEnemy
-        ImmediateAttackSappers.arrivalTextEnemy
-        Siege.letterLabelEnemy
-        Siege.arrivalTextEnemy
-        Siege.letterLabelFriendly
-        Siege.arrivalTextFriendly
-    DefInjected\RecipeDef\Recipes_Surgery.xml
-        InstallJoywire.label
-        InstallJoywire.description
-        InstallJoywire.jobString
-        InstallPainstopper.label
-        InstallPainstopper.description
-        InstallPainstopper.jobString
-    DefInjected\ResearchProjectDef\ResearchProjects_Misc.xml
-        IEDBomb.label
-        IEDBomb.description
-        IEDIncendiary.label
-        IEDIncendiary.description
-    DefInjected\RoomRoleDef\RoomRoles.xml
-        None.label
-        None.label
-        Room.label
-        Bedroom.label
-        PrisonCell.label
-        DiningRoom.label
-        RecRoom.label
-        Hospital.label
-        Laboratory.label
-        Workshop.label
-        Barracks.label
-        PrisonBarracks.label
-        Kitchen.label
-        Tomb.label
-        Barn.label
-    DefInjected\RoomStatDef\RoomStats.xml
-        Impressiveness.label
-        Impressiveness.scoreStages.0.label
-        Impressiveness.scoreStages.1.label
-        Impressiveness.scoreStages.2.label
-        Impressiveness.scoreStages.3.label
-        Impressiveness.scoreStages.4.label
-        Impressiveness.scoreStages.5.label
-        Impressiveness.scoreStages.6.label
-        Impressiveness.scoreStages.7.label
-        Impressiveness.scoreStages.8.label
-        Impressiveness.scoreStages.9.label
-        Impressiveness.scoreStages.10.label
-        Impressiveness.scoreStages.11.label
-        Wealth.label
-        Wealth.label
-        Wealth.scoreStages.0.label
-        Wealth.scoreStages.1.label
-        Wealth.scoreStages.2.label
-        Wealth.scoreStages.3.label
-        Wealth.scoreStages.4.label
-        Wealth.scoreStages.5.label
-        Wealth.scoreStages.6.label
-        Wealth.scoreStages.7.label
-        Wealth.scoreStages.8.label
-        Space.label
-        Space.label
-        Space.scoreStages.0.label
-        Space.scoreStages.1.label
-        Space.scoreStages.2.label
-        Space.scoreStages.3.label
-        Space.scoreStages.4.label
-        Space.scoreStages.5.label
-        Space.scoreStages.6.label
-        Beauty.label
-        Beauty.label
-        Beauty.label
-        Beauty.scoreStages.0.label
-        Beauty.scoreStages.1.label
-        Beauty.scoreStages.2.label
-        Beauty.scoreStages.3.label
-        Beauty.scoreStages.4.label
-        Beauty.scoreStages.5.label
-        Beauty.scoreStages.6.label
-        Beauty.scoreStages.7.label
-        Cleanliness.label
-        Cleanliness.label
-        Cleanliness.scoreStages.0.label
-        Cleanliness.scoreStages.1.label
-        Cleanliness.scoreStages.2.label
-        Cleanliness.scoreStages.3.label
-        Cleanliness.scoreStages.4.label
-        InfectionChanceFactor.label
-        ResearchSpeedFactor.label
-        ResearchSpeedFactor.label
-        GraveVisitingJoyGainFactor.label
-    DefInjected\RulePackDef\RulePacks_DescriptionMakers_Art.xml
-        ArtFurniture.rulePack.rulesStrings.0
-        ArtFurniture.rulePack.rulesStrings.1
-        ArtFurniture.rulePack.rulesStrings.2
-        ArtSarcophagusPlate.rulePack.rulesStrings.0
-        ArtSarcophagusPlate.rulePack.rulesStrings.1
-        ArtSarcophagusPlate.rulePack.rulesStrings.2
     DefInjected\RulePackDef\RulePacks_Global.xml
         GlobalCircumstances.rulePack.rulesStrings.0
         GlobalCircumstances.rulePack.rulesStrings.1
@@ -189,12 +54,9 @@
         NamerSculpture.rulePack.rulesStrings.5
         NamerSculpture.rulePack.rulesStrings.6
         NamerSculpture.rulePack.rulesStrings.7
-        NamerFurniture.rulePack.rulesStrings.0
         NamerFurniture.rulePack.rulesStrings.1
-        NamerFurniture.rulePack.rulesStrings.2
         NamerFurniture.rulePack.rulesStrings.3
         NamerSarcophagusPlate.rulePack.rulesStrings.0
-        NamerSarcophagusPlate.rulePack.rulesStrings.1
         NamerSarcophagusPlate.rulePack.rulesStrings.2
         NamerSarcophagusPlate.rulePack.rulesStrings.3
         NamerSarcophagusPlate.rulePack.rulesStrings.4
@@ -237,44 +99,6 @@
         NamerArtUtility.rulePack.rulesStrings.1
         NamerArtUtility.rulePack.rulesStrings.2
         NamerArtUtility.rulePack.rulesStrings.3
-    DefInjected\SkillDef\Skills.xml
-        Shooting.description
-        Melee.description
-        Social.description
-        Animals.skillLabel
-        Animals.description
-        Animals.pawnLabel
-        Medicine.description
-        Cooking.description
-        Construction.description
-        Growing.description
-        Mining.description
-        Artistic.description
-        Crafting.description
-        Research.description
-    DefInjected\SpecialThingFilterDef\SpecialThingFilters.xml
-        AllowNonSmeltableWeapons.label
-        AllowNonSmeltableWeapons.description
-        AllowPlantFood.label
-        AllowPlantFood.description
-    DefInjected\StatDef\Stats_Basics_General.xml
-        Cleanliness.label
-        Cleanliness.label
-        Cleanliness.description
-    DefInjected\StatDef\Stats_Building_Special.xml
-        TrapMeleeDamage.label
-        TrapMeleeDamage.description
-        TrapSpringChance.label
-        TrapSpringChance.description
-        ResearchSpeedFactor.label
-        ResearchSpeedFactor.label
-        ResearchSpeedFactor.description
-        MedicalTreatmentQualityFactor.label
-        MedicalTreatmentQualityFactor.description
-        ImmunityGainSpeedFactor.label
-        ImmunityGainSpeedFactor.description
-        WorkTableWorkSpeedFactor.label
-        WorkTableWorkSpeedFactor.description
     DefInjected\StatDef\Stats_Pawns_Combat.xml
         MeleeDPS.label
         MeleeDPS.description
